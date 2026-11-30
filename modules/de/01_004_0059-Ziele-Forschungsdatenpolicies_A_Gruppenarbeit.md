@@ -70,7 +70,7 @@ Ziel(e)
 Ablauf
 ---
 1. **Einstieg:** 
-   Lehrperson präsentiert Elemente einer Policy sowie deren Inhalte (s. o. Grafik) und erklärt den Arbeitsauftrag.
+   Lehrperson präsentiert Elemente einer Policy sowie deren Inhalte und erklärt den Arbeitsauftrag.
    
    Folgende Policies aus der Liste https://www.forschungsdaten.org/index.php/Data_Policies enthalten in etwa die im T2T 5 genannten Elemente (Stand August 2026):
 * Policy der Uni Mannheim: https://www.uni-mannheim.de/media/Einrichtungen/Abteilung_Kommunikation/Dokumente/forschung/Forschungsdaten-Policy.pdf
