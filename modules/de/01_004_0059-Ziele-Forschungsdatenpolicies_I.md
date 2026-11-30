@@ -61,6 +61,7 @@ Quelle: Hiemenz, B. M., Monika Kuberek, M. (2018)
 
 
 Elemente einer institutionellen Forschungsdaten-Policy:
+
 1. Präambel:
    * Ziel der Institution, Bedeutung FDM
    * Standards und fundamentale Grundsätze
@@ -97,7 +98,7 @@ Elemente einer institutionellen Forschungsdaten-Policy:
 ## Zugehörige Aktivitäts-Bricks
 
 - [Plenum]()
-- [Einzelarbeit] ()
+- [Einzelarbeit]()
 - [Tandem]()
 - [Gruppenarbeit]()
 
