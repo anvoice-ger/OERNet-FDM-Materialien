@@ -71,23 +71,20 @@ Ablauf
 ---
 1. **Einstieg:** 
    Lehrperson präsentiert Elemente einer Policy und erklärt den Arbeitsauftrag (s. u.).
-   
-* Elemente einer institutionellen Forschungsdaten-Policy: Präambel, Geltungsbereich, Rechtliche Aspekte, Umgang mit Forschungsdaten, Verantwortlichkeiten, Gültigkeit
-
 
 2. **Erarbeitung:** 
    Alle TN bekommen eine Forschungsdatenpolicy (Fachdisziplin, eigene Institution oder eine aus der Liste
    https://www.forschungsdaten.org/index.php/Data_Policies wie z. B. die Policy der Uni Mannheim: https://www.uni-mannheim.de/media/Einrichtungen/Abteilung_Kommunikation/Dokumente/forschung/Forschungsdaten-Policy.pdf
    oder die Policy der Uni Wien https://rdm.univie.ac.at/de/fdm-policy-und-faq/) und sollen sich die Policy genau anschauen und reflektieren, ob Ziele definiert wurden, welche der Elemente dort genannt sind und welche weiteren Informationen enthalten sind.
 
-4. **Sicherung:** 
+3. **Sicherung:** 
    TN tragen im Plenum (Chat oder Zuruf) die Ergebnisse zusammen oder Lehrperson präsentiert die Ergebnisse (Videokonferenztool mit Präsentationstool, Chatfunktionen)
 
 
 Benötigtes Material
 ---
-- **Foliensatz**
-- **Forschungsdaten-Policies**
+- Foliensatz
+- Forschungsdaten-Policies
 
 ### Didaktische Parameter / Didaktische Einordnung
 
