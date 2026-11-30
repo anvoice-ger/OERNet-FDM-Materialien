@@ -99,9 +99,8 @@ Forschungsdaten Policies haben das Ziel, **den Umgang mit Forschungsdaten in ein
   * Eine Empfehlungen zur Vereinfachung der Nachnutzung von Forschungsdaten
   * Einen Überblick über Berichtspflichten und ggfs. Sanktionen.“ [1] 
 
----
 
-Quellenangaben:
+## Quellen und weiterführende Literatur
 
 [1] forschungsdaten.info. (2025). Leitlinien und Policies. Abgerufen am 23.01.2026 https://forschungsdaten.info/themen/ethik-und-gute-wissenschaftliche-praxis/leitlinien-und-policies/ 
 
@@ -111,4 +110,10 @@ Quellenangaben:
 
 [4] Universität Wien. Die FDM Policy der Universität Wien. Abgerufen am 23.01.2026 https://rdm.univie.ac.at/de/fdm-policy-und-faq/
 
----
+
+## Zugehörige Aktivitäts-Bricks
+
+- [Plenum](https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0058-Ziele-Forschungsdatenpolicies_A_Plenum.md)
+- [Einzelarbeit](https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0058-Ziele-Forschungsdatenpolicies_A_Einzelarbeit.md)
+- [Tandem](https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0058-Ziele-Forschungsdatenpolicies_A_Tandem.md)
+- [Gruppenarbeit](https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0058-Ziele-Forschungsdatenpolicies_A_Gruppenarbeit.md)
