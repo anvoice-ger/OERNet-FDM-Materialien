@@ -70,10 +70,9 @@ Ziel(e)
 Ablauf
 ---
 1. **Einstieg:** 
-   Lehrperson präsentiert Elemente einer Policy sowie deren Inhalte (s. o. Grafik) und erklärt den Arbeitsauftrag:
-   Die Kleingruppen sollen sich eine Policy (der eigenen Institution, der Fachdisziplin oder einer Policy aus der Liste) anschauen und reflektieren, ob Ziele definiert wurden, welche der Elemente dort genannt sind und welche Informationen sie enthalten (Videokonferenztool mit Präsentationstool)
-
-Folgende Policies aus der Liste https://www.forschungsdaten.org/index.php/Data_Policies enthalten in etwa die im T2T 5 genannten Elemente (Stand August 2026):
+   Lehrperson präsentiert Elemente einer Policy sowie deren Inhalte (s. o. Grafik) und erklärt den Arbeitsauftrag.
+   
+   Folgende Policies aus der Liste https://www.forschungsdaten.org/index.php/Data_Policies enthalten in etwa die im T2T 5 genannten Elemente (Stand August 2026):
 * Policy der Uni Mannheim: https://www.uni-mannheim.de/media/Einrichtungen/Abteilung_Kommunikation/Dokumente/forschung/Forschungsdaten-Policy.pdf
 * Policy der Uni Wien: https://rdm.univie.ac.at/de/fdm-policy-und-faq/
 * Policy der FU Berlin:  https://refubium.fu-berlin.de/bitstream/handle/fub188/30821/Forschungsdaten-Policy_der_Freien_Universitaet_Berlin.pdf?sequence=2&isAllowed=y
@@ -82,9 +81,9 @@ Folgende Policies aus der Liste https://www.forschungsdaten.org/index.php/Data_P
 * Policy der Hochschule Bremen: www.hs-bremen.de/assets/hsb/de/Dokumente/Referate/R02/Rechtssammlung/Qualitätssicherung/Forschungsdaten-Policy_der_Hochschule_Bremen__Fassung_Amtliche_Mitteilungen_der_HSB_2-2025_vom_2025-02-03_.pdf
 
 2. **Erarbeitung:** 
-   Kleingruppen analysieren die Policy (Videokonferenztool ggf. mit Breakout-Räumen, ggf. Tool für kollaboratives Texten)
+   Die Kleingruppen schauen sich eine Policy (der eigenen Institution, der Fachdisziplin oder einer Policy aus der Liste) an und reflektieren, ob Ziele definiert wurden, welche der Elemente dort genannt sind und welche weiteren Informationen sie enthalten (Videokonferenztool ggf. mit Breakout-Räumen, ggf. Tool für kollaboratives Texten)
    
-4. **Sicherung:** 
+3. **Sicherung:** 
    Kleingruppen tragen im Plenum die Ergebnisse (jeweils) stichwortartig im Plenum zusammen (Videokonferenztool)
 
 
