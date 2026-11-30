@@ -46,7 +46,7 @@ LearningResourceType: Microlearning Unit
 >
 ## Didaktische Umsetzung: 
 
-**Sozialform:** Plenum
+**Sozialform:** Gruppenarbeit
 
 Kurzbeschreibung
 ---
