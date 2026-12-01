@@ -35,7 +35,7 @@ LearningResourceType: Microlearning Unit
 -->
 # Elemente und Ziele von Forschungsdatenpolicies
 
-**Dateiname:** `01_004_0059-Ziele-Forschungsdatenpolicies_A_Plenum.md`
+**Dateiname:** `01_004_0059-Ziele-Forschungsdatenpolicies_A_Tandem.md`
 
 ## Lernziel dieser Einheit
 > **Der folgende Lehr-/Lerninhalt adressiert das folgende Lernziel:**
@@ -72,17 +72,15 @@ Ablauf
 1. **Einstieg:** 
    Lehrperson präsentiert Elemente einer Policy sowie deren Inhalte  und erklärt den Arbeitsauftrag.
    
-   Folgende Policies aus der Liste https://www.forschungsdaten.org/index.php/Data_Policies enthalten in etwa die im T2T 5 genannten Elemente:
-* Policy der Uni Mannheim: https://www.uni-mannheim.de/media/Einrichtungen/Abteilung_Kommunikation/Dokumente/forschung/Forschungsdaten-Policy.pdf
-* Policy der Uni Wien: https://rdm.univie.ac.at/de/fdm-policy-und-faq/
+   Die Policies der Uni Mannheim und der Uni Wien aus der Liste von Policies auf https://www.forschungsdaten.org/index.php/Data_Policies enthalten in etwa die im T2T 5 genannten Elemente.
    
    
 2. **Erarbeitung:** 
-   Die Tandems schauen sich eine Policy (der eigenen Institution, der Fachdisziplin oder einer Policy aus der Liste) gemeinsam an und reflektieren, ob Ziele definiert wurden, welche der Elemente dort genannt sind und welche Informationen sie enthalten. (Videokonferenztool mit Präsentationstool)
+   Die Tandems schauen sich eine Policy (der eigenen Institution, der Fachdisziplin oder einer Policy aus der Liste) gemeinsam an und reflektieren, ob Ziele definiert wurden, welche der Elemente einer Policy und welche weiteren Informationen die untersuchte Policy enthält. (Videokonferenztool mit Präsentationstool)
    
    
 3. **Sicherung:** 
-   Ausgewählte Tandem präsentieren die Ergebnisse (jeweils) im Plenum (Videokonferenztool)
+   Einige Tandems präsentieren ihre Ergebnisse im Plenum (Videokonferenztool)
 
 
 Benötigtes Material
