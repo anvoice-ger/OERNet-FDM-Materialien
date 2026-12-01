@@ -44,7 +44,7 @@ LearningResourceType: Microlearning Unit
 
 ### Vorausgesetzte Lernziele <!-- optional -->
 >
-> - Lernende können die Elemente und Ziele von Forschungsdaten-Policies benennen. `LZM-ID: 01_004_0059` (LZM-FDM v3, 2025)
+> - Lernende können die Elemente und Ziele von Forschungsdaten-Policies benennen. `LZM-ID: 01_004_0058` (LZM-FDM v3, 2025)
 
 ### Weiterführende Lernziele <!-- optional -->
 
