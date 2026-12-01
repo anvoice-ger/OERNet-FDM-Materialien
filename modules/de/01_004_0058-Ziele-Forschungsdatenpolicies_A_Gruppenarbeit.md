@@ -76,7 +76,7 @@ Ablauf
    Die Teilnehmenden werden in Kleingruppen mit eigenem Breaktoutraum aufgeteilt und bekommen jeweils eine andere Policy aus der Liste auf forschungsdaten.org [1]. Sie prüfen, ob in der Policy Ziele genannt werden und gleichen die Struktur/Elemente der Policy mit den im Einstieg vorgestellen Elementen ab. Sie halten vorhandene Ziele sowie Unterschiede und Übereinstimmungen fest. (Videokonferenztool, Whiteboard oder anderes Tool für kollaboratives (Er)Arbeiten)
 
 3. **Sicherung:** 
-    Einige Teilnehmende tragen ihre Ergebnisse im Plenum kurz vor. Lehrperson fasst das Vorgetragene zusammen und präsentiert ggf. als Ergebnissicherung die Ziele von Policies (Videokonferenztool mit Präsentationstool)
+    Die Kleingruppen tragen ihre Ergebnisse den anderen im Plenum kurz vor. Lehrperson fasst zum Schluss das Vorgetragene zusammen und präsentiert ggf. als Ergebnissicherung die Ziele von Policies (Videokonferenztool mit Präsentationstool)
 
 Benötigtes Material
 ---
