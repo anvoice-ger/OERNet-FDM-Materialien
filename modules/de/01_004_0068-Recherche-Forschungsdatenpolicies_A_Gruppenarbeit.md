@@ -87,7 +87,7 @@ Wenn ja, dann beantworten sie folgende Fragen.
 
 
 3. **Sicherung:** 
-Kleingruppen tragen im Plenum die Ergebnisse zusammen bzw. präsentiert Lehrperson  ggf. die Ergebnisse (Videokonferenztool mit Präsentationstool) 
+Kleingruppen tragen im Plenum die Ergebnisse im Chat oder mündlich zusammen bzw. präsentiert Lehrperson  ggf. die Ergebnisse (Videokonferenztool mit Präsentationstool) 
 
 
 
