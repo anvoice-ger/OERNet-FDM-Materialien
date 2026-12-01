@@ -42,7 +42,7 @@ LearningResourceType: Microlearning Unit
 >
 > - Lernende können unter Anleitung Recherchen zu Forschungsdaten-Policies durchführen. `LZM-ID: 01_004_0069` (LZM-FDM v3, 2025)
 >
-> **Zugehöriger Input-Brick:** [01_004_0069-Recherche-Forschungsdatenpolicies](https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0059-Ziele-Forschungsdatenpolicies_A_Plenum.md)
+> **Zugehöriger Input-Brick:** [01_004_0069-Recherche-Forschungsdatenpolicies](https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0069-Recherche-Forschungsdatenpolicies_I.md)
 >
 ## Didaktische Umsetzung: 
 
