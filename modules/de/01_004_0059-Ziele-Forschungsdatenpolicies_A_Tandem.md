@@ -70,7 +70,7 @@ Ziel(e)
 Ablauf
 ---
 1. **Einstieg:** 
-   Lehrperson präsentiert Elemente einer Policy sowie deren Inhalte  und erklärt den Arbeitsauftrag.
+   Lehrperson präsentiert Elemente einer Policy sowie deren Inhalte  und erklärt den Arbeitsauftrag. (Videokonferenztool)
    
    Die Policies der Uni Mannheim und der Uni Wien aus der Liste von Policies auf https://www.forschungsdaten.org/index.php/Data_Policies enthalten in etwa die im T2T 5 genannten Elemente.
    
