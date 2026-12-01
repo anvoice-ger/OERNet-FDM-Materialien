@@ -62,7 +62,6 @@ Zeit
 
 Ziel(e)
 ---
-- **Aktivierung**
 - **Interaktion**
 - **Reflektion**
 - **Sicherung**
@@ -77,7 +76,7 @@ Ablauf
    Die Teilnehmenden recherieren jeweils eine der folgenden Aufträge auf der Webseite.
    * a) Welche Arten von Forschungsdatenpolicies gibt es?
    * b) Gibt es unter "interdisziplinäre Policies" eine ihnen bereits bekannte?
-   * c) Gibt es für ihre Fachdisziplin eine Policy gibt?
+   * c) Gibt es für ihre Fachdisziplin eine Policy?
    * d) Welche Berliner Universitäten, Hochschulen und Forschungseinrichtungen besitzen eine Forschungsdatenpolicy? 
    (Videokonferenztool mit Präsentationstool)
 
@@ -103,7 +102,7 @@ Benötigtes Material
 
 **Ziel der Methode**
 
-- [x] Aktivierung
+- [ ] Aktivierung
 - [x] Interaktion
 - [ ] Team-Building
 - [x] Reflexion
