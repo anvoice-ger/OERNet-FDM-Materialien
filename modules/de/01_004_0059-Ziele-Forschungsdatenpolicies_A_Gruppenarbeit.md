@@ -71,19 +71,14 @@ Ablauf
 ---
 1. **Einstieg:** 
    Lehrperson präsentiert Elemente einer Policy sowie deren Inhalte und erklärt den Arbeitsauftrag.
-   
-   Folgende Policies aus der Liste https://www.forschungsdaten.org/index.php/Data_Policies enthalten in etwa die im T2T 5 genannten Elemente (Stand August 2026):
-* Policy der Uni Mannheim: https://www.uni-mannheim.de/media/Einrichtungen/Abteilung_Kommunikation/Dokumente/forschung/Forschungsdaten-Policy.pdf
-* Policy der Uni Wien: https://rdm.univie.ac.at/de/fdm-policy-und-faq/
-* Policy der FU Berlin:  https://refubium.fu-berlin.de/bitstream/handle/fub188/30821/Forschungsdaten-Policy_der_Freien_Universitaet_Berlin.pdf?sequence=2&isAllowed=y
-* Policy der Uni München: https://epub.ub.uni-muenchen.de/116800/1/Leitfaden_fuer_FDM_in_den_DH__Version1-2_.pdf
-* Policy der RWTH Aachen:  https://www.rwth-aachen.de/cms/root/Forschung/Forschungsdatenmanagement/Forschungsdatenmanagement-an-der-RWTH/~ncfw/Leitlinie-zum-Forschungsdatenmanagement/
-* Policy der Hochschule Bremen: www.hs-bremen.de/assets/hsb/de/Dokumente/Referate/R02/Rechtssammlung/Qualitätssicherung/Forschungsdaten-Policy_der_Hochschule_Bremen__Fassung_Amtliche_Mitteilungen_der_HSB_2-2025_vom_2025-02-03_.pdf
 
 2. **Erarbeitung:** 
-   Die Kleingruppen schauen sich eine Policy (der eigenen Institution, der Fachdisziplin oder einer Policy aus der Liste) an und reflektieren, ob Ziele definiert wurden, welche der Elemente dort genannt sind und welche weiteren Informationen sie enthalten (Videokonferenztool ggf. mit Breakout-Räumen, ggf. Tool für kollaboratives Texten)
+   Die Kleingruppen schauen sich eine Policy (der eigenen Institution, der Fachdisziplin oder einer Policy aus der Liste auf forschungsdaten.org [1]) an und reflektieren, ob Ziele definiert wurden, welche der Elemente dort genannt sind und welche weiteren Informationen sie enthalten (Videokonferenztool ggf. mit Breakout-Räumen, ggf. Tool für kollaboratives Texten)
+
+   Tipp: Die Policies der Universität Mannheim [2], der Universität Wien [3], der Freien Universität Berlin [4], der Universität München [5], der RWTH Aachen [6] und der Hochschule Bremen [7] enthalten in etwa die genannten Elemente. (Stand: Dezember 2026)
+
    
-3. **Sicherung:** 
+4. **Sicherung:** 
    Kleingruppen tragen im Plenum die Ergebnisse (jeweils) stichwortartig im Plenum zusammen (Videokonferenztool)
 
 
@@ -153,6 +148,23 @@ Benötigtes Material
 - [x] Tool für kollaboratives Texten (z. B. ZUMpad)
 - [ ] Lernplattform (z. B. Moodle)
 - [ ] Sonstige Werkzeuge: 
+
+## Quellen und weiterführende Literatur
+[1] forschungsdaten.org. (2026). Data Policies. Abgerufen am 01.12.2026. https://www.forschungsdaten.org/index.php/Data_Policies
+
+[2] Universität Mannheim. (2024). Forschungsdatenpolicy der Universität Mannheim. Version 1.0. Abgerufen am 01.12.2026. https://www.uni-mannheim.de/media/Einrichtungen/Abteilung_Kommunikation/Dokumente/forschung/Forschungsdaten-Policy.pdf
+
+[3] Universität Wien. (k. A.). RDM Policy and FAQs. Abgerufen am 01.12.2026. https://rdm.univie.ac.at/index.php?id=149316&L=1&id=149316 
+
+[4] Freie Universität Berlin. (2021). Forschungsdaten-Policy der Freien Universität Berlin. Abgerufen am 01.12.2026. https://refubium.fu-berlin.de/bitstream/handle/fub188/30821/Forschungsdaten-Policy_der_Freien_Universitaet_Berlin.pdf?sequence=2&isAllowed=y
+
+[5] LMU München. (k. A.) Leitfaden für den Umgang mit Forschungsdaten in den digitalen Geisteswissenschaften an
+der Ludwig-Maximilians-Universität München (LMU). Version 1.2. Abgerufen am 01.12.2026. https://epub.ub.uni-muenchen.de/116800/1/Leitfaden_fuer_FDM_in_den_DH__Version1-2_.pdf
+
+[6] RWHT Aachen. (2024). FDM-Leitlinie an der RWTH Aachen. Abgerufen am 01.12.2026. https://www.rwth-aachen.de/cms/root/Forschung/Forschungsdatenmanagement/Forschungsdatenmanagement-an-der-RWTH/~ncfw/Leitlinie-zum-Forschungsdatenmanagement/
+
+[7] Hochschule Bremen (2025). Forschungsdaten-Policy der Hochschule Bremen. Abgerufen am 01.12.2026. https://www.hs-bremen.de/assets/hsb/de/Dokumente/Referate/R02/Rechtssammlung/Qualit%C3%A4tssicherung/Forschungsdaten-Policy_der_Hochschule_Bremen__Fassung_Amtliche_Mitteilungen_der_HSB_2-2025_vom_2025-02-03_.pdf
+
 
 
 ## Lizenzhinweise & Autor*innen
