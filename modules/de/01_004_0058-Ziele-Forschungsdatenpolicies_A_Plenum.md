@@ -70,14 +70,14 @@ Ziel(e)
 Ablauf
 ---
 1. **Einstieg:** 
-   Lehrperson präsentiert Definition und Ziele von Forschungsdaten-Policies (Videokonferenztool mit Präsentationstool)
+   Lehrperson präsentiert Definition und Ziele von Forschungsdaten-Policies. (Videokonferenztool mit Präsentationstool)
 
 2. **Erarbeitung:** 
-   Alle TN bekommen ca. zwei oder drei Policies aus der Liste (s. o.) mit dem Ziel, diese mit den präsentierten Zielen von Policies abzugleichen und deren Elemente (erkennbar an den strukturgebenden Abschnitten) zusammenzutragen (mündlich im Plenum oder im Chat)
+   Alle TN bekommen ca. zwei oder drei Policies aus der Liste von Policies auf forschungsdaten.org [1] mit dem Ziel, diese mit den präsentierten Zielen von Policies abzugleichen und deren Elemente (erkennbar an den strukturgebenden Abschnitten) zusammenzutragen. (mündlich im Plenum oder im Chat)
 Fragen: *Welche der genannten Ziele findet ihr in den Forschungsdaten-Policies?* und *Welche Elemente sind in den Forschungsdaten-Policies enthalten?*
 
 3. **Sicherung:** 
-   Lehrperson präsentiert als Ergebnissicherung die Elemente s.o. (Videokonferenztool mit Präsentationstool)
+   Lehrperson präsentiert als Ergebnissicherung die Elemente. (Videokonferenztool mit Präsentationstool)
 
 
 Benötigtes Material
@@ -146,6 +146,10 @@ Benötigtes Material
 - [ ] Tool für kollaboratives Texten (z. B. ZUMpad)
 - [ ] Lernplattform (z. B. Moodle)
 - [ ] Sonstige Werkzeuge: 
+
+
+## Quellen und weiterführende Literatur
+[1] forschungsdaten.org. (2026). Data Policies. Abgerufen am 01.12.2026. https://www.forschungsdaten.org/index.php/Data_Policies
 
 
 ## Lizenzhinweise & Autor*innen
