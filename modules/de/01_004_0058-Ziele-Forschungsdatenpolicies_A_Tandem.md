@@ -73,7 +73,7 @@ Ablauf
   Lehrperson präsentiert und trägt zuerst Definition, Ziele und dann die Elemente von Policies von Forschungsdaten-Policies vor (Videokonferenztool mit Präsentationstool)
 
 2. **Erarbeitung:** 
-   Tandems bekommen jeweils zwei Policies: eine mit Zielen und mehrheitlich übereinstimmenden Elementen wie im Einstieg beschrieben und eine ohne bzw. mit nur wenig Übereinstimmungen. Sie sollen sich die Policies überfliegend anschauen, sich über deren Inhalte austauschen, kurz diskutieren und beurteilen, welche Policy aus ihrer Sicht nachvollziehbar und auf die Praxis gut übertragbar und anwendbar ist. (Videokonferenztool mit Präsentation)
+   Tandems bekommen jeweils zwei Policies aus der Liste von forschungsdaten.org [1]: eine mit Zielen und mehrheitlich übereinstimmenden Elementen wie im Einstieg beschrieben und eine ohne bzw. mit nur wenig Übereinstimmungen. Sie sollen sich die Policies überfliegend anschauen, sich über deren Inhalte austauschen, kurz diskutieren und beurteilen, welche Policy aus ihrer Sicht nachvollziehbar und auf die Praxis gut übertragbar und anwendbar ist. (Videokonferenztool mit Präsentation)
 
 3. **Sicherung:** 
    Ausgewählte - oder je nach Zeit alle - Paare tragen ihr Ergebnis im Plenum kurz vor (Videokonferenztool mit Präsentation)
@@ -145,6 +145,10 @@ Benötigtes Material
 - [ ] Tool für kollaboratives Texten (z. B. ZUMpad)
 - [ ] Lernplattform (z. B. Moodle)
 - [ ] Sonstige Werkzeuge: 
+
+
+## Quellen und weiterführende Literatur
+[1] forschungsdaten.org. (2026). Data Policies. Abgerufen am 01.12.2026. https://www.forschungsdaten.org/index.php/Data_Policies
 
 
 ## Lizenzhinweise & Autor*innen
