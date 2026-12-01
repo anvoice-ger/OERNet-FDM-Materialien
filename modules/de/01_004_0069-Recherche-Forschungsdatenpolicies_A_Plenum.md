@@ -58,7 +58,7 @@ Vorbereitungsaufwand
 
 Zeit
 ---
-10 - 15 Minuten
+5 - 10 Minuten
 
 Ziel(e)
 ---
