@@ -65,8 +65,8 @@ Recherche in der Überblickliste mit bestehenden Policies von forschungsdaten.or
 
 ## Zugehörige Aktivitäts-Bricks
 
-- [Plenum]()
-- [Einzelarbeit]()
-- [Tandem]()
-- [Gruppenarbeit]()
+- [Plenum](https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0069-Recherche-Forschungsdatenpolicies_A_Plenum.md)
+- [Einzelarbeit](https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0069-Recherche-Forschungsdatenpolicies_A_Einzelarbeit.md)
+- [Tandem](https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0069-Recherche-Forschungsdatenpolicies_A_Tandem.md)
+- [Gruppenarbeit](https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0069-Recherche-Forschungsdatenpolicies_A_Gruppenarbeit.md)
 
