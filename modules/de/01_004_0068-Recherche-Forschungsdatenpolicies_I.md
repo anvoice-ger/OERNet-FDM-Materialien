@@ -18,7 +18,7 @@ link: https://raw.githubusercontent.com/RDM4CAU/OER_playground/refs/heads/main/h
 
 licence: CC BY
 
-comment: Mirco-Content zum Lernziel "Lernende können die Elemente und Ziele von Forschungsdaten-Policies erläutern." Dieses Modul ist Teil eines Einführungskurses zum Forschungsdatenmanagement, der von “OER.net UAG FDM-Basiskurs” auf Grundlage der Lernzielmatrix zum FDM entwickelt wurde. Der Basiskurs entwickelt das Konzept der EduBricks weiter und ist als “Arbeitsgruppe 3: Einbettung und Vernetzung des modularen und skalierbaren Konzeptes” zudem Teil der NFDI-Sektion Education and Training (EduTrain).
+comment: Mirco-Content zum Lernziel "Lernende können eigenständig Recherchen zu Forschungsdaten-Policies durchführen." Dieses Modul ist Teil eines Einführungskurses zum Forschungsdatenmanagement, der von “OER.net UAG FDM-Basiskurs” auf Grundlage der Lernzielmatrix zum FDM entwickelt wurde. Der Basiskurs entwickelt das Konzept der EduBricks weiter und ist als “Arbeitsgruppe 3: Einbettung und Vernetzung des modularen und skalierbaren Konzeptes” zudem Teil der NFDI-Sektion Education and Training (EduTrain).
 
 title: Elemente und Ziele von Forschungsdatenpolicies
 
@@ -45,23 +45,21 @@ LearningResourceType: Microlearning Unit
 ### Vorausgesetzte Lernziele <!-- optional -->
 >
 > - Lernende können die Elemente und Ziele von Forschungsdaten-Policies benennen. `LZM-ID: 01_004_0058` (LZM-FDM v3, 2025)
-> - Lernende können die Elemente und Ziele von Forschungsdaten-Policies benennen. `LZM-ID: 01_004_0059` (LZM-FDM v3, 2025)
+> - Lernende können die Elemente und Ziele von Forschungsdaten-Policies erläutern. `LZM-ID: 01_004_0059` (LZM-FDM v3, 2025)
+> - Lernende können unter Anleitung Recherchen zu Forschungsdaten-Policies durchführen. `LZM-ID: 01_004_0069` (LZM-FDM v3, 2025)
 
 ### Weiterführende Lernziele <!-- optional -->
 
 > **Folgende Lernziele bieten sich für das direkte Weiterlernen an:**
 >
-> - Lernende können eigenständig Recherchen zu Forschungsdaten-Policies durchführen. `LZM-ID: 01_004_0068` (LZM-FDM v3, 2025) (https://github.com/anvoice-ger/fdm-basis/blob/main/Archiv/r_av_01_004_0068.md ALT.. )
+> keine
 
 # Inhalte und Kontext
-
-
+Recherche im Internet auch in der Überblickliste mit bestehenden Policies von forschungsdaten.org. [1]
 
 
 ## Quellen und weiterführende Literatur
-
-
-
+[1] forschungsdaten.info. (2026). Leitlinien und Policies. Abgerufen am 01.12.2026.https://www.forschungsdaten.org/index.php/Data_Policies
 
 
 ## Zugehörige Aktivitäts-Bricks
