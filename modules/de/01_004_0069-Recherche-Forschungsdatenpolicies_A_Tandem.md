@@ -76,7 +76,7 @@ Ablauf
    Tandems erarbeiten die Inhalte (jeweils pro Frage eine Person) und stellen sich die Ergebnisse gegenseitig vor (im Videokonferenztool z. B. per Direktchat)
 
 Paar Variante 1:
-* Rcherche auf der Webseite recherchieren, welche Arten von Forschungsdatenpolicies es gibt.
+* Recherche, welche Arten von Forschungsdatenpolicies es gibt.
 * Recherche unter "interdisziplinäre Policies", welche Policy bereits bekannt sind.
 
 Paar Variante 2:
