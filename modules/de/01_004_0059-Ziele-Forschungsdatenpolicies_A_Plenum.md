@@ -73,9 +73,7 @@ Ablauf
    Lehrperson präsentiert Elemente einer Policy und erklärt den Arbeitsauftrag (s. u.).
 
 2. **Erarbeitung:** 
-   Alle TN bekommen eine Forschungsdatenpolicy (Fachdisziplin, eigene Institution oder eine aus der Liste
-   https://www.forschungsdaten.org/index.php/Data_Policies wie z. B. die Policy der Uni Mannheim: https://www.uni-mannheim.de/media/Einrichtungen/Abteilung_Kommunikation/Dokumente/forschung/Forschungsdaten-Policy.pdf
-   oder die Policy der Uni Wien https://rdm.univie.ac.at/de/fdm-policy-und-faq/) und sollen sich die Policy genau anschauen und reflektieren, ob Ziele definiert wurden, welche der Elemente dort genannt sind und welche weiteren Informationen enthalten sind.
+   Alle TN bekommen eine Forschungsdatenpolicy (Fachdisziplin, eigene Institution oder eine aus der Liste von forschungsdaten.org [1] wie die der Universität Mannheim [2] oder Wien [3]), sollen sich diese genau anschauen und reflektieren, ob Ziele definiert wurden, welche der Elemente dort genannt sind und welche weiteren Informationen enthalten sind.
 
 3. **Sicherung:** 
    TN tragen im Plenum (Chat oder Zuruf) die Ergebnisse zusammen oder Lehrperson präsentiert die Ergebnisse (Videokonferenztool mit Präsentationstool, Chatfunktionen)
@@ -149,9 +147,17 @@ Benötigtes Material
 - [ ] Sonstige Werkzeuge: 
 
 
+## Quellen und weiterführende Literatur
+[1] forschungsdaten.org. (2026). Data Policies. Abgerufen am 01.12.2026. https://www.forschungsdaten.org/index.php/Data_Policies
+
+[2] Universität Mannheim. (2024). Forschungsdatenpolicy der Universität Mannheim. Version 1.0. Abgerufen am 01.12.2026. https://www.uni-mannheim.de/media/Einrichtungen/Abteilung_Kommunikation/Dokumente/forschung/Forschungsdaten-Policy.pdf
+
+[3] Universität Wien. (k. A.). RDM Policy and FAQs. Abgerufen am 01.12.2026. https://rdm.univie.ac.at/index.php?id=149316&L=1&id=149316 
+
+
 ## Lizenzhinweise & Autor*innen
 
 Lizenz: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-Autor:in: Anne Voigt (0000-0002-2873-3201)
+Autorin: Anne Voigt (0000-0002-2873-3201)
 
