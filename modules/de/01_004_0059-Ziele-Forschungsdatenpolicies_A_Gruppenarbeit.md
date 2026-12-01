@@ -35,7 +35,7 @@ LearningResourceType: Microlearning Unit
 -->
 # Elemente und Ziele von Forschungsdatenpolicies
 
-**Dateiname:** `01_004_0059-Ziele-Forschungsdatenpolicies_A_Plenum.md`
+**Dateiname:** `01_004_0059-Ziele-Forschungsdatenpolicies_A_Policies.md`
 
 ## Lernziel dieser Einheit
 > **Der folgende Lehr-/Lerninhalt adressiert das folgende Lernziel:**
