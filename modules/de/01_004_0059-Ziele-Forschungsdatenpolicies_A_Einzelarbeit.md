@@ -72,7 +72,7 @@ Ablauf
 1. **Einstieg:** 
    Die Elemente einer Policy sowie deren Inhalte und der Arbeitsauftrags werden präsentiert. (Videokonferenztool bzw. Lernplattform)
    
-   Die Policies der Uni Mannheim und der Uni Wien aus der Liste von Policies auf https://www.forschungsdaten.org/index.php/Data_Policies enthalten in etwa die im T2T 5 genannten Elemente.
+   Tipp: Die Policies der Universität Mannheim [1] und der Universität Wien [2] aus der Liste von Policies auf forschungsdaten.org [3] enthalten in etwa die genannten Elemente. (Stand: Dezember 2026)
    
    
 2. **Erarbeitung:** 
@@ -149,6 +149,14 @@ Benötigtes Material
 - [ ] Tool für kollaboratives Texten (z. B. ZUMpad)
 - [ ] Lernplattform (z. B. Moodle)
 - [ ] Sonstige Werkzeuge: 
+
+
+## Quellen und weiterführende Literatur
+[1] Universität Mannheim. (2024). Forschungsdatenpolicy der Universität Mannheim. Version 1.0. Abgerufen am 01.12.2026. https://www.uni-mannheim.de/media/Einrichtungen/Abteilung_Kommunikation/Dokumente/forschung/Forschungsdaten-Policy.pdf
+
+[2] Universität Wien. (k. A.). RDM Policy and FAQs. Abgerufen am 01.12.2026. https://rdm.univie.ac.at/index.php?id=149316&L=1&id=149316 
+
+[3] forschungsdaten.org. (2026). Data Policies. Abgerufen am 01.12.2026. https://www.forschungsdaten.org/index.php/Data_Policies
 
 
 ## Lizenzhinweise & Autor*innen
