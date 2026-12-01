@@ -73,13 +73,13 @@ Ablauf
 
    Präsenz: Lehrperson präsentiert und trägt zuerst Definition, Ziele und dann die Elemente von Policies von Forschungsdaten-Policies vor (Videokonferenztool mit Präsentationstool)
 
-   Selbstlernen: Lerende erarbeiten sich Definition, Ziele und  die Elemente von Policies von Forschungsdaten-Policies mit vorgegebenem Material (Lernplattform, Foliensatz oder kurzer Screeencast)
+   Selbstlernen: Lernende erarbeiten sich Definition, Ziele und die Elemente von Policies von Forschungsdaten-Policies mit vorgegebenem Material (Lernplattform, Foliensatz oder kurzer Screeencast)
 
-3. **Erarbeitung:** 
+2. **Erarbeitung:** 
    TN bekommt eine oder zwei Policies und schaut sich beide überfliegend an. Dabei wird geprüft, ob in der Policy Ziele definiert werden, und die Struktur/Elemente der Policy mit dem unter Einstieg präsentiertem Input abgegelichen. 
 
-4. **Sicherung:**
-   Die Ergebnissicherung erfolgt durch Abgleich mit Lösungsvorschlag.
+3. **Sicherung:**
+   Die Ergebnissicherung erfolgt durch Abgleich mit einem Lösungsvorschlag.
 
 Benötigtes Material
 ---
@@ -147,6 +147,10 @@ Benötigtes Material
 - [ ] Tool für kollaboratives Texten (z. B. ZUMpad)
 - [x] Lernplattform (z. B. Moodle)
 - [ ] Sonstige Werkzeuge: 
+
+
+## Quellen und weiterführende Literatur
+[1] forschungsdaten.org. (2026). Data Policies. Abgerufen am 01.12.2026. https://www.forschungsdaten.org/index.php/Data_Policies
 
 
 ## Lizenzhinweise & Autor*innen
