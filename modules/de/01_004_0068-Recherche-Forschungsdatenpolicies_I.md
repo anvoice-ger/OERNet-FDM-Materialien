@@ -59,7 +59,7 @@ Recherche im Internet auch in der Überblickliste mit bestehenden Policies von f
 
 
 ## Quellen und weiterführende Literatur
-[1] forschungsdaten.info. (2026). Leitlinien und Policies. Abgerufen am 01.12.2026.https://www.forschungsdaten.org/index.php/Data_Policies
+[1] forschungsdaten.org. (2026). Data Policies. Abgerufen am 01.12.2026. https://www.forschungsdaten.org/index.php/Data_Policies
 
 
 ## Zugehörige Aktivitäts-Bricks
