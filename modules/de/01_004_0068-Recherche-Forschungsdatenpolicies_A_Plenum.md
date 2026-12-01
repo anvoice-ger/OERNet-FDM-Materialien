@@ -50,7 +50,7 @@ LearningResourceType: Microlearning Unit
 
 Kurzbeschreibung
 ---
-Die Lernenden lernen eine Forschungsdatenpolicy kennen. Ziel ist es, einen tieferen Überblick über Ziele und Elemente von Forschungsdaten-Policies zu bekommen.
+Die Lernenden lernen eine für sie relevante Forschungsdatenpolicy im Detail kennen. 
 
 Vorbereitungsaufwand
 ---
