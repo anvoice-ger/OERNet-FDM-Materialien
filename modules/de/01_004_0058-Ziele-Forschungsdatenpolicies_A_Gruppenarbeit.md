@@ -73,10 +73,10 @@ Ablauf
   Lehrperson präsentiert und trägt zuerst Definition und dann die Elemente von Forschungsdaten-Policies vor (Videokonferenztool mit Präsentationstool)
 
 2. **Erarbeitung:** 
-   Die Teilnehmenden werden in Kleingruppen mit eigenem Breaktoutraum aufgeteilt und bekommen jeweils eine andere Policy. Sie sollen dann schauen, ob in der Policy Ziele genannt werden und die Struktur/Elemente der Policy mit den im Einstieg vorgestellen Elementen abgleichen, vorhandene Ziele sowie Unterschiede und Übereinstimmungen festhalten und den anderen kurz vortragen (Videokonferenztool, Whiteboard oder anderes Tool für kollaboratives (Er)Arbeiten)
+   Die Teilnehmenden werden in Kleingruppen mit eigenem Breaktoutraum aufgeteilt und bekommen jeweils eine andere Policy aus der Liste auf forschungsdaten.org [1]. Sie prüfen, ob in der Policy Ziele genannt werden und gleichen die Struktur/Elemente der Policy mit den im Einstieg vorgestellen Elementen ab. Sie halten vorhandene Ziele sowie Unterschiede und Übereinstimmungen fest. (Videokonferenztool, Whiteboard oder anderes Tool für kollaboratives (Er)Arbeiten)
 
 3. **Sicherung:** 
-   Lehrperson fasst das Vorgetragene zusammen und präsentiert als Ergebnissicherung die Ziele von Policies (Videokonferenztool mit Präsentationstool)
+    Einige Teilnehmende tragen ihre Ergebnisse im Plenum kurz vor. Lehrperson fasst das Vorgetragene zusammen und präsentiert ggf. als Ergebnissicherung die Ziele von Policies (Videokonferenztool mit Präsentationstool)
 
 Benötigtes Material
 ---
@@ -144,6 +144,10 @@ Benötigtes Material
 - [x] Tool für kollaboratives Texten (z. B. ZUMpad)
 - [ ] Lernplattform (z. B. Moodle)
 - [ ] Sonstige Werkzeuge: 
+
+
+## Quellen und weiterführende Literatur
+[1] forschungsdaten.org. (2026). Data Policies. Abgerufen am 01.12.2026. https://www.forschungsdaten.org/index.php/Data_Policies
 
 
 ## Lizenzhinweise & Autor*innen
