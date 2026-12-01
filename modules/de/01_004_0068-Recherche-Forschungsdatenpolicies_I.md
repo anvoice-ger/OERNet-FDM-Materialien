@@ -20,7 +20,7 @@ licence: CC BY
 
 comment: Mirco-Content zum Lernziel "Lernende können eigenständig Recherchen zu Forschungsdaten-Policies durchführen." Dieses Modul ist Teil eines Einführungskurses zum Forschungsdatenmanagement, der von “OER.net UAG FDM-Basiskurs” auf Grundlage der Lernzielmatrix zum FDM entwickelt wurde. Der Basiskurs entwickelt das Konzept der EduBricks weiter und ist als “Arbeitsgruppe 3: Einbettung und Vernetzung des modularen und skalierbaren Konzeptes” zudem Teil der NFDI-Sektion Education and Training (EduTrain).
 
-title: Elemente und Ziele von Forschungsdatenpolicies
+title: Recherche zu Forschungsdatenpolicies
 
 description: Dieses Template wurde als Vorlage für die Entwicklung von Microlearning-Content zum Themenbereich Forschungsdatenmanagement (FDM) in Orientierung an Lernzielen der [Lernzielmatrix zum Forschungsdatenmanagement (FDM)](https://zenodo.org/records/15025246) entwickelt.
 
@@ -55,7 +55,7 @@ LearningResourceType: Microlearning Unit
 > keine
 
 # Inhalte und Kontext
-Recherche im Internet auch in der Überblickliste mit bestehenden Policies von forschungsdaten.org. [1]
+Recherche im Internet und auch in der Überblickliste mit bestehenden Policies von forschungsdaten.org. [1]
 
 
 ## Quellen und weiterführende Literatur
@@ -64,8 +64,8 @@ Recherche im Internet auch in der Überblickliste mit bestehenden Policies von f
 
 ## Zugehörige Aktivitäts-Bricks
 
-- [Plenum]()
-- [Einzelarbeit]()
-- [Tandem]()
-- [Gruppenarbeit]()
+- [Plenum](https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0068-Recherche-Forschungsdatenpolicies_A_Plenum.md)
+- [Einzelarbeit](https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0068-Recherche-Forschungsdatenpolicies_A_Einzelarbeit.md)
+- [Tandem](https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0068-Recherche-Forschungsdatenpolicies_A_Tandem.md)
+- [Gruppenarbeit](https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0068-Recherche-Forschungsdatenpolicies_A_Gruppenarbeit.md)
 
