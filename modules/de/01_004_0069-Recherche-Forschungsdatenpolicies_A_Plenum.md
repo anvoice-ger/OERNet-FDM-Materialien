@@ -70,7 +70,7 @@ Ziel(e)
 Ablauf
 ---
 1. **Einstieg:** 
-   Lehrperson präsentiert Rechercheauftrag für die Webseite auf forschungsdaten.org [1] und und verteilt verschiedene Aufgaben. (Videokonferenztool mit Präsentationstool)
+   Lehrperson präsentiert Rechercheauftrag für die Webseite auf forschungsdaten.org [1] und verteilt verschiedene Aufgaben. (Videokonferenztool mit Präsentationstool)
 
 
 2. **Erarbeitung:**
