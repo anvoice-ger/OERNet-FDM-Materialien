@@ -63,7 +63,6 @@ Zeit
 Ziel(e)
 ---
 - **Aktivierung**
-- **Interaktion**
 - **Reflektion**
 - **Sicherung**
 
@@ -74,16 +73,16 @@ Ablauf
 
 2. **Erarbeitung:** 
    Lernende Person soll recherchieren, ob es an ihrer Einrichtung (Institution) bzw. für ihre Fachdisziplin eine Forschungsdatenpolicy gibt und Fragen beantworten.
-   Recherche erfolgt entweder auf den Seite der Institution, auf fachspezifischen Seiten oder unter forschungsdaten.org [1]. (Videokonferenztool mit Präsentationstool)
+   Recherche erfolgt entweder auf der Seite der eigenen Institution, auf fachspezifischen Seiten oder unter forschungsdaten.org [1]. (Videokonferenztool mit Präsentationstool)
 
-Fragen: 
-* Gibt es an der Hochschule, Universität, Forschungseinrichtung eine Forschungsdatenpolicy? 
-* Gibt es für die Fachdisziplin eine Forschungsdatenpolicy?
+   Fragen: 
+   * Gibt es an der Hochschule, Universität, Forschungseinrichtung eine Forschungsdatenpolicy? 
+   * Gibt es für die Fachdisziplin eine Forschungsdatenpolicy?
 
-Wenn ja, dann folgende Fragen beantworten. 
-* An wen richtet sich die Forschungsdatenpolicy?
-* Was wird in der Policy geregelt?
-* Wo bekommt man Antworten auf Fragen zur Policy bzw. Beratung zu Aspekten des Forschungsdatenmanagements?
+   Wenn ja, dann folgende Fragen beantworten. 
+   * An wen richtet sich die Forschungsdatenpolicy?
+   * Was wird in der Policy geregelt?
+   * Wo bekommt man Antworten auf Fragen zur Policy bzw. Beratung zu Aspekten des Forschungsdatenmanagements?
 
 
 3. **Sicherung:** 
@@ -102,9 +101,9 @@ Benötigtes Material
 
 **Ziel der Methode**
 
-- [ ] Aktivierung
-- [x] Interaktion
-- [x] Team-Building
+- [x] Aktivierung
+- [ ] Interaktion
+- [ ] Team-Building
 - [x] Reflexion
 - [ ] Feedback
 - [x] Sicherung
