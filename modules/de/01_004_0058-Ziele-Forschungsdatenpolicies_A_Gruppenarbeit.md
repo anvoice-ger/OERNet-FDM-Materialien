@@ -62,8 +62,8 @@ Zeit
 
 Ziel(e)
 ---
-- **Aktivierung**
 - **Interaktion**
+- **Team-Building**
 - **Reflektion**
 - **Sicherung**
 
@@ -73,7 +73,7 @@ Ablauf
   Lehrperson präsentiert und trägt zuerst Definition und dann die Elemente von Forschungsdaten-Policies vor (Videokonferenztool mit Präsentationstool)
 
 2. **Erarbeitung:** 
-   Die Teilnehmenden werden in Kleingruppen mit eigenem Breaktoutraum aufgeteilt und bekommen jeweils eine andere Policy aus der Liste auf forschungsdaten.org [1]. Sie prüfen, ob in der Policy Ziele genannt werden und gleichen die Struktur/Elemente der Policy mit den im Einstieg vorgestellen Elementen ab. Sie halten vorhandene Ziele sowie Unterschiede und Übereinstimmungen fest. (Videokonferenztool, Whiteboard oder anderes Tool für kollaboratives (Er)Arbeiten)
+   Die Teilnehmenden werden in Kleingruppen (mit eigenem Breaktoutraum) aufgeteilt und bekommen jeweils eine andere Policy aus der Liste auf forschungsdaten.org [1]. Sie prüfen, ob in der Policy Ziele genannt werden und gleichen die Struktur/Elemente der Policy mit den im Einstieg vorgestellen Elementen ab. Sie halten vorhandene Ziele sowie Unterschiede und Übereinstimmungen fest. (Videokonferenztool, Whiteboard oder anderes Tool für kollaboratives (Er)Arbeiten)
 
 3. **Sicherung:** 
     Die Kleingruppen tragen ihre Ergebnisse den anderen im Plenum kurz vor. Lehrperson fasst zum Schluss das Vorgetragene zusammen und präsentiert ggf. als Ergebnissicherung die Ziele von Policies (Videokonferenztool mit Präsentationstool)
@@ -91,7 +91,7 @@ Benötigtes Material
 
 - [ ] Aktivierung
 - [x] Interaktion
-- [ ] Team-Building
+- [x] Team-Building
 - [x] Reflexion
 - [ ] Feedback
 - [x] Sicherung
@@ -99,7 +99,7 @@ Benötigtes Material
 
 **Lehrveranstaltungsphase**
 
-- [ ] Orientierung
+- [x] Orientierung
 - [x] Erarbeitung
 - [x] Ergebnissicherung
 - [ ] Feedback
@@ -107,9 +107,9 @@ Benötigtes Material
 
 **Gruppengröße**
 
-- [ ] bis 10 Personen
+- [x] bis 10 Personen
 - [ ] bis 20 Personen
-- [x] bis 40 Personen
+- [ ] bis 40 Personen
 - [ ] mehr als 40 Personen
 
 
