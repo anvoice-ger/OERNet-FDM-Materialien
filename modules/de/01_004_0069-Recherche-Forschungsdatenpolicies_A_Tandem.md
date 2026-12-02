@@ -73,18 +73,18 @@ Ablauf
 
 
 2. **Erarbeitung:**
-   Tandems erarbeiten die Inhalte (jeweils pro Frage eine Person) und stellen sich die Ergebnisse gegenseitig vor (im Videokonferenztool z. B. per Direktchat)
+   Tandems erarbeiten die Inhalte (jeweils pro Frage eine Person) und stellen sich die Ergebnisse gegenseitig vor (Videokonferenztool z. B. per Direktchat)
 
 Paar Variante 1:
 * Recherche, welche Arten von Forschungsdatenpolicies es gibt.
 * Recherche unter "interdisziplinäre Policies", welche Policy bereits bekannt sind.
 
 Paar Variante 2:
-* Reecherche, ob es für die eigene Fachdisziplin eine Policy gibt.
+* Recherche, ob es für die eigene Fachdisziplin eine Policy gibt.
 * Recherche, ob die eigene Institution unter den institutionellen Policies gelistet ist.
 
 Lösungsvorschlag zu Variante 1:
-* Interdisziplinäre, fachspezifische, institutionelle, auf Bundeslandebene, von Förderorganisationen, Zeitschriftenpolicies (Journal), von Forschungsprojekten
+* Interdisziplinäre, fachspezifische, institutionelle, Bundesländer, Förderorganisationen, Zeitschriftenpolicies (Journal), Forschungsprojekte
 * ggf. DFG: Empfehlungen zur Sicherung guter wissenschaftlicher Praxis
 
 
@@ -103,7 +103,7 @@ Benötigtes Material
 
 **Ziel der Methode**
 
-- [x] Aktivierung
+- [ ] Aktivierung
 - [x] Interaktion
 - [ ] Team-Building
 - [x] Reflexion
