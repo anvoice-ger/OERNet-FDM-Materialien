@@ -62,8 +62,8 @@ Zeit
 
 Ziel(e)
 ---
-- **Aktivierung**
 - **Interaktion**
+- **Team-Building**
 - **Reflektion**
 - **Sicherung**
 
@@ -73,14 +73,14 @@ Ablauf
    Lehrperson präsentiert Arbeitsauftrag. (Videokonferenztool mit Präsentationstool) 
 
 2. **Erarbeitung:** 
-   Kleingruppn sollen recherchieren, ob es an ihrer Einrichtung (Institution) bzw. für ihre Fachdisziplin eine Forschungsdatenpolicy gibt und Fragen beantworten.
-   Recherche erfolgt entweder auf den Seite ihrer Institution, fachspezifischen Seiten oder unter forschungsdaten.org [1]. (Videokonferenztool mit Breakouträumen. ggf. Tool für kollaboratives Arbeiten)
+   Kleingruppen sollen recherchieren, ob es an ihrer Einrichtung (Institution) bzw. für ihre Fachdisziplin eine Forschungsdatenpolicy gibt und Fragen beantworten.
+   Recherche erfolgt entweder auf der Seite ihrer Institution, auf fachspezifischen Seiten oder unter forschungsdaten.org [1]. (Videokonferenztool mit Breakouträumen. ggf. Tool für kollaboratives Arbeiten)
 
 Fragen: 
 * Gibt es an der Hochschule, Universität, Forschungseinrichtung eine Forschungsdatenpolicy? 
 * Gibt es für die Fachdisziplin eine Forschungsdatenpolicy?
 
-Wenn ja, dann beantworten sie folgende Fragen. 
+Wenn ja, dann folgende Fragen beantworten. 
 * An wen richtet sich die Forschungsdatenpolicy?
 * Was wird in der Policy geregelt?
 * Wo bekommen sie Antworten auf Fragen zur Policy bzw. Beratung zu Aspekten des Forschungsdatenmanagements?
