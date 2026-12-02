@@ -63,7 +63,6 @@ Zeit
 Ziel(e)
 ---
 - **Aktivierung**
-- **Interaktion**
 - **Reflektion**
 - **Sicherung**
 
@@ -76,7 +75,7 @@ Ablauf
    Selbstlernen: Lernende erarbeiten sich Definition, Ziele und die Elemente von Policies von Forschungsdaten-Policies mit vorgegebenem Material (Lernplattform, Foliensatz oder kurzer Screeencast)
 
 2. **Erarbeitung:** 
-   TN bekommt eine oder zwei Policies und schaut sich beide überfliegend an. Dabei wird geprüft, ob in der Policy Ziele definiert werden, und die Struktur/Elemente der Policy mit dem unter Einstieg präsentiertem Input abgegelichen. 
+   Der/Die Teilnehmende bekommt eine oder zwei Policies und schaut sich beide überfliegend an. Dabei wird geprüft, ob in der Policy Ziele definiert werden, und die Struktur/Elemente der Policy mit dem unter Einstieg präsentiertem Input abgeglichen. 
 
 3. **Sicherung:**
    Die Ergebnissicherung erfolgt durch Abgleich mit einem Lösungsvorschlag.
@@ -110,10 +109,10 @@ Benötigtes Material
 
 **Gruppengröße**
 
-- [ ] bis 10 Personen
+- [x] bis 10 Personen
 - [ ] bis 20 Personen
 - [ ] bis 40 Personen
-- [x] mehr als 40 Personen
+- [ ] mehr als 40 Personen
 
 
 **Aufwand**
