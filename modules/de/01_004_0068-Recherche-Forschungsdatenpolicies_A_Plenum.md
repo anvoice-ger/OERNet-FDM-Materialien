@@ -63,7 +63,6 @@ Zeit
 Ziel(e)
 ---
 - **Aktivierung**
-- **Interaktion**
 - **Reflektion**
 - **Sicherung**
 
@@ -73,21 +72,21 @@ Ablauf
    Lehrperson präsentiert Arbeitsauftrag.  
 
 2. **Erarbeitung:** 
-   Teilnehmenden sollen recherchieren, ob es an ihrer Einrichtung (Institution) bzw. für ihre Fachdisziplin eine Forschungsdatenpolicy gibt und Fragen beantworten.
-   Recherche erfolgt entweder auf den Seite ihrer Institution, fachspezifischen Seiten oder unter forschungsdaten.org [1]. (Videokonferenztool mit Präsentationstool)
+   Die Teilnehmenden sollen recherchieren, ob es an ihrer Einrichtung (Institution) bzw. für ihre Fachdisziplin eine Forschungsdatenpolicy gibt und Fragen beantworten.
+   Recherche erfolgt entweder auf den Seite ihrer Institution, auf fachspezifischen Seiten oder unter forschungsdaten.org [1]. (Videokonferenztool mit Präsentationstool)
 
 Fragen: 
 * Gibt es an der Hochschule, Universität, Forschungseinrichtung eine Forschungsdatenpolicy? 
 * Gibt es für die Fachdisziplin eine Forschungsdatenpolicy?
 
-Wenn ja, dann beantworten sie folgende Fragen. 
+Wenn ja, dann folgende Fragen beantworten. 
 * An wen richtet sich die Forschungsdatenpolicy?
 * Was wird in der Policy geregelt?
 * Wo bekommen sie Antworten auf Fragen zur Policy bzw. Beratung zu Aspekten des Forschungsdatenmanagements?
 
 
 3. **Sicherung:** 
-   Die Teilnehmenden tragen im Plenum die Ergebnisse im Chat oder mündlich zusammen bzw. präsentiert Lehrperson  ggf. die Ergebnisse (Videokonferenztool mit Präsentationstool) 
+   Die Teilnehmenden tragen im Plenum die Ergebnisse im Chat oder mündlich zusammen bzw. präsentiert die Lehrperson  ggf. die Ergebnisse (Videokonferenztool mit Präsentationstool) 
 
 
 
@@ -102,8 +101,8 @@ Benötigtes Material
 
 **Ziel der Methode**
 
-- [ ] Aktivierung
-- [x] Interaktion
+- [x] Aktivierung
+- [ ] Interaktion
 - [ ] Team-Building
 - [x] Reflexion
 - [ ] Feedback
