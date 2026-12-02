@@ -63,7 +63,6 @@ Zeit
 Ziel(e)
 ---
 - **Aktivierung**
-- **Interaktion**
 - **Reflektion**
 - **Sicherung**
 
