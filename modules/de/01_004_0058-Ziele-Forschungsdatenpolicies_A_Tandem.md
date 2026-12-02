@@ -35,7 +35,7 @@ LearningResourceType: Microlearning Unit
 -->
 # Elemente und Ziele von Forschungsdatenpolicies
 
-**Dateiname:** `01_004_0058-Ziele-Forschungsdatenpolicies_A_Partner_innenarbeit.md`
+**Dateiname:** `01_004_0058-Ziele-Forschungsdatenpolicies_A_Tandem.md`
 
 ## Lernziel dieser Einheit
 > **Der folgende Lehr-/Lerninhalt adressiert das folgende Lernziel:**
@@ -46,7 +46,7 @@ LearningResourceType: Microlearning Unit
 >
 ## Didaktische Umsetzung: 
 
-**Sozialform:** Partner*innenarbeit
+**Sozialform:** Tandem
 
 Kurzbeschreibung
 ---
@@ -82,7 +82,7 @@ Ablauf
 Benötigtes Material
 ---
 - **Foliensatz**
-- **Forschungsdaten-Policies**
+- **Forschungsdaten-Policies (mindestens zwei verschiedene und für die Aufgabe geeignete)**
 
 ### Didaktische Parameter / Didaktische Einordnung
 
@@ -108,16 +108,16 @@ Benötigtes Material
 
 **Gruppengröße**
 
-- [ ] bis 10 Personen
-- [x] bis 20 Personen
+- [x] bis 10 Personen
+- [ ] bis 20 Personen
 - [ ] bis 40 Personen
 - [ ] mehr als 40 Personen
 
 
 **Aufwand**
 
-- [x] gering
-- [ ] mittel
+- [ ] gering
+- [x] mittel
 - [ ] hoch
 
 
