@@ -84,7 +84,7 @@ Ablauf
    Der Lösungsvorschlag wird präsentiert bzw. präsentiert Lehrperson  ggf. die Ergebnisse (Videokonferenztool mit Präsentationstool) 
 
    Lösungsvorschlag:
-   * a) Interdisziplinäre, fachspezifische, institutionelle, auf Bundeslandebene, von Förderorganisationen, Zeitschriftenpolicies (Journal), von Forschungsprojekten
+   * a) Interdisziplinäre, fachspezifische, institutionelle, Bundesländer, Förderorganisationen, Zeitschriftenpolicies (Journal), Forschungsprojekte
    * b) DFG: Empfehlungen zur Sicherung guter wissenschaftlicher Praxis
 
 
