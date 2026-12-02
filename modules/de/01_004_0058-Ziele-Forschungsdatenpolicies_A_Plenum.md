@@ -74,6 +74,7 @@ Ablauf
 
 2. **Erarbeitung:** 
    Alle TN bekommen ca. zwei oder drei Policies aus der Liste von Policies auf forschungsdaten.org [1] mit dem Ziel, diese mit den präsentierten Zielen von Policies abzugleichen und deren Elemente (erkennbar an den strukturgebenden Abschnitten) zusammenzutragen. (mündlich im Plenum oder im Chat)
+
 Fragen: *Welche der genannten Ziele findet ihr in den Forschungsdaten-Policies?* und *Welche Elemente sind in den Forschungsdaten-Policies enthalten?*
 
 3. **Sicherung:** 
