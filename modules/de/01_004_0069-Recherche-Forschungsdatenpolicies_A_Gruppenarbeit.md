@@ -73,7 +73,7 @@ Ablauf
 
 
 2. **Erarbeitung:**
-   Die Kleingruppen recherieren jeweils einen der folgenden Aufträge auf der Webseite.
+   Die Kleingruppen recherieren jeweils einen der folgenden Aufträge:
    * a) Welche Arten von Forschungsdatenpolicies gibt es?
    * b) Gibt es unter "interdisziplinäre Policies" eine ihnen bereits bekannte?
    * c) Gibt es für ihre Fachdisziplin eine Policy?
