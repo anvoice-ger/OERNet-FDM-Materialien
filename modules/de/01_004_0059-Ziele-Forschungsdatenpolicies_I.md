@@ -44,14 +44,14 @@ LearningResourceType: Microlearning Unit
 
 ### Vorausgesetzte Lernziele <!-- optional -->
 >
-> - Lernende können die Elemente und Ziele von Forschungsdaten-Policies benennen. `LZM-ID: 01_004_0058` (LZM-FDM v3, 2025)
+> - Lernende können die Elemente und Ziele von Forschungsdaten-Policies benennen. `LZM-ID: 01_004_0058` (LZM-FDM v3, 2025) (https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0058-Ziele-Forschungsdatenpolicies_I.md)
 
 ### Weiterführende Lernziele <!-- optional -->
 
 > **Folgende Lernziele bieten sich für das direkte Weiterlernen an:**
 >
-> - Lernende können unter Anleitung Recherchen zu Forschungsdaten-Policies durchführen. `LZM-ID: 01_004_0069` (LZM-FDM v3, 2025) (https://github.com/anvoice-ger/fdm-basis/blob/main/Archiv/r_av_01_004_0069.md ALT.. )
-> - Lernende können eigenständig Recherchen zu Forschungsdaten-Policies durchführen. `LZM-ID: 01_004_0068` (LZM-FDM v3, 2025) (https://github.com/anvoice-ger/fdm-basis/blob/main/Archiv/r_av_01_004_0068.md ALT.. )
+> - Lernende können unter Anleitung Recherchen zu Forschungsdaten-Policies durchführen. `LZM-ID: 01_004_0069` (LZM-FDM v3, 2025) (https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0069-Recherche-Forschungsdatenpolicies_I.md)
+> - Lernende können eigenständig Recherchen zu Forschungsdaten-Policies durchführen. `LZM-ID: 01_004_0068` (LZM-FDM v3, 2025) (https://github.com/anvoice-ger/OERNet-FDM-Materialien/blob/main/modules/de/01_004_0068-Recherche-Forschungsdatenpolicies_I.md)
 
 # Inhalte und Kontext
 
@@ -60,7 +60,7 @@ LearningResourceType: Microlearning Unit
 Quelle: Hiemenz, B. M., Monika Kuberek, M. (2018)
 
 
-Elemente einer institutionellen Forschungsdaten-Policy:
+**Elemente einer institutionellen Forschungsdaten-Policy:**
 
 1. Präambel:
    * Ziel der Institution, Bedeutung FDM
