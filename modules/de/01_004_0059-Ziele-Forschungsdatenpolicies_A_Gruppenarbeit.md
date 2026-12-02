@@ -35,7 +35,7 @@ LearningResourceType: Microlearning Unit
 -->
 # Elemente und Ziele von Forschungsdatenpolicies
 
-**Dateiname:** `01_004_0059-Ziele-Forschungsdatenpolicies_A_Policies.md`
+**Dateiname:** `01_004_0059-Ziele-Forschungsdatenpolicies_A_Gruppenarbeit.md`
 
 ## Lernziel dieser Einheit
 > **Der folgende Lehr-/Lerninhalt adressiert das folgende Lernziel:**
@@ -64,6 +64,7 @@ Ziel(e)
 ---
 - **Aktivierung**
 - **Interaktion**
+- **Team-Building**
 - **Reflektion**
 - **Sicherung**
 
@@ -95,7 +96,7 @@ Benötigtes Material
 
 - [x] Aktivierung
 - [x] Interaktion
-- [ ] Team-Building
+- [x] Team-Building
 - [x] Reflexion
 - [ ] Feedback
 - [x] Sicherung
