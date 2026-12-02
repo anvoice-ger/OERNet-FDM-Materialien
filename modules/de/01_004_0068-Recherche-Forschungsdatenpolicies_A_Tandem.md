@@ -74,16 +74,16 @@ Ablauf
 
 2. **Erarbeitung:** 
    Tandems sollen recherchieren, ob es an ihrer Einrichtung (Institution) bzw. für ihre Fachdisziplin eine Forschungsdatenpolicy gibt und Fragen beantworten.
-   Recherche erfolgt entweder auf den Seite ihrer Institution, fachspezifischen Seiten oder unter forschungsdaten.org [1]. (Videokonferenztool mit Breakouträumen. ggf. Tool für kollaboratives Arbeiten)
+   Recherche erfolgt entweder auf der Seite ihrer Institution, auf fachspezifischen Seiten oder unter forschungsdaten.org [1]. (Videokonferenztool mit Breakouträumen. ggf. Tool für kollaboratives Arbeiten)
 
-Fragen: 
-* Gibt es an der Hochschule, Universität, Forschungseinrichtung eine Forschungsdatenpolicy? 
-* Gibt es für die Fachdisziplin eine Forschungsdatenpolicy?
+   Fragen: 
+   * Gibt es an der Hochschule, Universität, Forschungseinrichtung eine Forschungsdatenpolicy? 
+   * Gibt es für die Fachdisziplin eine Forschungsdatenpolicy?
 
-Wenn ja, dann beantworten sie folgende Fragen. 
-* An wen richtet sich die Forschungsdatenpolicy?
-* Was wird in der Policy geregelt?
-* Wo bekommen sie Antworten auf Fragen zur Policy bzw. Beratung zu Aspekten des Forschungsdatenmanagements?
+   Wenn ja, dann beantworten sie folgende Fragen. 
+   * An wen richtet sich die Forschungsdatenpolicy?
+   * Was wird in der Policy geregelt?
+   * Wo bekommen sie Antworten auf Fragen zur Policy bzw. Beratung zu Aspekten des Forschungsdatenmanagements?
 
 
 3. **Sicherung:** 
@@ -102,9 +102,9 @@ Benötigtes Material
 
 **Ziel der Methode**
 
-- [ ] Aktivierung
+- [x] Aktivierung
 - [x] Interaktion
-- [x] Team-Building
+- [ ] Team-Building
 - [x] Reflexion
 - [ ] Feedback
 - [x] Sicherung
@@ -120,8 +120,8 @@ Benötigtes Material
 
 **Gruppengröße**
 
-- [ ] bis 10 Personen
-- [x] bis 20 Personen
+- [x] bis 10 Personen
+- [ ] bis 20 Personen
 - [ ] bis 40 Personen
 - [ ] mehr als 40 Personen
 
