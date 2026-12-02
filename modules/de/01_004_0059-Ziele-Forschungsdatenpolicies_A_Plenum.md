@@ -73,10 +73,10 @@ Ablauf
    Lehrperson präsentiert Elemente einer Policy und erklärt den Arbeitsauftrag (s. u.).
 
 2. **Erarbeitung:** 
-   Alle TN bekommen eine Forschungsdatenpolicy (Fachdisziplin, eigene Institution oder eine aus der Liste von forschungsdaten.org [1] wie die der Universität Mannheim [2] oder Wien [3]), sollen sich diese genau anschauen und reflektieren, ob Ziele definiert wurden, welche der Elemente dort genannt sind und welche weiteren Informationen enthalten sind.
+   Alle Teilnehmenden bekommen eine Forschungsdatenpolicy (Fachdisziplin, eigene Institution oder eine aus der Liste von forschungsdaten.org [1] wie die der Universität Mannheim [2] oder Wien [3]), sollen sich diese genau anschauen und reflektieren, ob Ziele definiert wurden, welche der Elemente dort genannt sind und welche weiteren Informationen enthalten sind.
 
 3. **Sicherung:** 
-   TN tragen im Plenum (Chat oder Zuruf) die Ergebnisse zusammen oder Lehrperson präsentiert die Ergebnisse (Videokonferenztool mit Präsentationstool, Chatfunktionen)
+   Teilnehmende tragen im Plenum (Chat oder Zuruf) die Ergebnisse zusammen oder Lehrperson präsentiert die Ergebnisse (Videokonferenztool mit Präsentationstool, Chatfunktionen)
 
 
 Benötigtes Material
