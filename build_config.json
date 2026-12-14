@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "output": "01_004_0058-Ziele-Forschungsdatenpolicies.md",
+      "files": [
+        "de/01_004_0058-Ziele-Forschungsdatenpolicies_I.md",
+        "de/01_004_0058-Ziele-Forschungsdatenpolicies_A_Einzelarbeit.md",
+        "de/01_004_0058-Ziele-Forschungsdatenpolicies_A_Gruppenarbeit.md",
+        "de/01_004_0058-Ziele-Forschungsdatenpolicies_A_Plenum.md",
+        "de/01_004_0058-Ziele-Forschungsdatenpolicies_A_Tandem.md"
+      ]
+    }
+  ]
+}

@@ -113,6 +113,32 @@ Für die Nutzung in **LiaScript** oder anderen Markdown-basierten Lernumgebungen
 
 Vor dem Einsatz prüfen: Links, eingebettete Medien, Antwortanzeigen, Barrierefreiheit, Mobilansicht und Zugriffsrechte.
 
+### Markdown-Dateien automatisch zusammenführen
+
+Mit `build_modules.py` lassen sich ausgewählte Dateien aus `modules/` in einer festgelegten Reihenfolge zu Markdown-Dateien im Ordner `build/` zusammenfügen. Die Auswahl und Reihenfolge stehen in `build_config.json`:
+
+```json
+{
+  "builds": [
+    {
+      "output": "mein-kurs.md",
+      "files": [
+        "de/datei-1.md",
+        "de/datei-2.md"
+      ]
+    }
+  ]
+}
+```
+
+`output` ist relativ zu `build/`, die Einträge unter `files` sind relativ zu `modules/`. Für weitere zusammengeführte Dateien kann ein zusätzlicher Eintrag in `builds` ergänzt werden. Anschließend im Projektordner ausführen:
+
+```text
+python build_modules.py
+```
+
+Eine alternative JSON-Konfiguration lässt sich mit `python build_modules.py --config pfad/zur/config.json` angeben. Das Skript benötigt keine zusätzlichen Python-Pakete.
+
 ---
 
 ## 8. Didaktische Hinweise
